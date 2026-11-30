@@ -1,0 +1,94 @@
+Release 14.7 - xst P.20131013 (lin64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+--> 
+Parameter TMPDIR set to /home/ise/Lab_1/xst/projnav.tmp
+
+
+Total REAL time to Xst completion: 1.00 secs
+Total CPU time to Xst completion: 0.00 secs
+ 
+--> 
+Parameter xsthdpdir set to /home/ise/Lab_1/xst
+
+
+Total REAL time to Xst completion: 1.00 secs
+Total CPU time to Xst completion: 0.00 secs
+ 
+--> 
+Reading design: four_bit_adder_subtractor.prj
+
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Parsing
+  3) HDL Elaboration
+  4) HDL Synthesis
+       4.1) HDL Synthesis Report
+  5) Advanced HDL Synthesis
+       5.1) Advanced HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Partition Report
+  8) Design Summary
+       8.1) Primitive and Black Box Usage
+       8.2) Device utilization summary
+       8.3) Partition Resource Summary
+       8.4) Timing Report
+            8.4.1) Clock Information
+            8.4.2) Asynchronous Control Signals Information
+            8.4.3) Timing Summary
+            8.4.4) Timing Details
+            8.4.5) Cross Clock Domains Report
+
+
+=========================================================================
+*                          HDL Parsing                                  *
+=========================================================================
+Parsing VHDL file "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" into library work
+Parsing entity <four_bit_adder_subtractor>.
+Parsing architecture <structural> of entity <four_bit_adder_subtractor>.
+ERROR:HDLCompiler:402 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 23: Expected an architecture identifier in index
+ERROR:HDLCompiler:432 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 23: Formal <x> has no actual or default value.
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 13. x is declared here
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 13. y is declared here
+ERROR:HDLCompiler:402 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 24: Expected an architecture identifier in index
+ERROR:HDLCompiler:432 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 24: Formal <x> has no actual or default value.
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 17. x is declared here
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 17. y is declared here
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 17. z is declared here
+ERROR:HDLCompiler:402 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 25: Expected an architecture identifier in index
+ERROR:HDLCompiler:432 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 25: Formal <x> has no actual or default value.
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 13. x is declared here
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 13. y is declared here
+ERROR:HDLCompiler:402 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 26: Expected an architecture identifier in index
+ERROR:HDLCompiler:432 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 26: Formal <x> has no actual or default value.
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 17. x is declared here
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 17. y is declared here
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 17. z is declared here
+ERROR:HDLCompiler:402 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 27: Expected an architecture identifier in index
+ERROR:HDLCompiler:432 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 27: Formal <x> has no actual or default value.
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 13. x is declared here
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 13. y is declared here
+ERROR:HDLCompiler:402 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 28: Expected an architecture identifier in index
+ERROR:HDLCompiler:432 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 28: Formal <x> has no actual or default value.
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 17. x is declared here
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 17. y is declared here
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 17. z is declared here
+ERROR:HDLCompiler:402 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 29: Expected an architecture identifier in index
+ERROR:HDLCompiler:432 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 29: Formal <x> has no actual or default value.
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 13. x is declared here
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 13. y is declared here
+ERROR:HDLCompiler:402 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 30: Expected an architecture identifier in index
+ERROR:HDLCompiler:432 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 30: Formal <x> has no actual or default value.
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 17. x is declared here
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 17. y is declared here
+INFO:HDLCompiler:1408 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 17. z is declared here
+ERROR:HDLCompiler:854 - "/home/ise/Lab_1/four_bit_adder_subtractor.vhd" Line 11: Unit <structural> ignored due to previous errors.
+VHDL file /home/ise/Lab_1/four_bit_adder_subtractor.vhd ignored due to errors
+--> 
+
+
+Total memory usage is 431628 kilobytes
+
+Number of errors   :   17 (   0 filtered)
+Number of warnings :    0 (   0 filtered)
+Number of infos    :    0 (   0 filtered)
+

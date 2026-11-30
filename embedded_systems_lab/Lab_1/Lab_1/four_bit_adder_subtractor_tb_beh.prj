@@ -1,0 +1,6 @@
+vhdl work "or_gate.vhd"
+vhdl work "half_adder.vhd"
+vhdl work "xor_gate.vhd"
+vhdl work "full_adder.vhd"
+vhdl work "four_bit_adder_subtractor.vhd"
+vhdl work "four_bit_adder_subtractor_tb.vhd"

@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "/home/ise/Lab_1/four_bit_adder_subtractor_tb_isim_beh.exe" -prj "/home/ise/Lab_1/four_bit_adder_subtractor_tb_beh.prj" "work.four_bit_adder_subtractor_tb" 

@@ -1,0 +1,23 @@
+% ¦¦¦ Find a route ¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦
+find_route(Start, Goal) :-
+path(Start, Goal, [Start], Path, Dist),
+format('Route: ~w~n', [Path]),
+format('Total Distance: ~w km~n', [Dist]).
+% ¦¦¦ Find shortest route (brute force over all paths) ¦¦¦¦¦
+shortest_route(Start, Goal) :-
+findall(D-P,
+path(Start, Goal, [Start], P, D),
+Pairs),
+Pairs \= [],
+msort(Pairs, [MinD-MinP|_]),
+format('Shortest Route: ~w~n', [MinP]),
+format('Distance: ~w km~n', [MinD]).
+% ¦¦¦ List all routes ¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦
+all_routes(Start, Goal) :-
+findall(D-P,
+path(Start, Goal, [Start], P, D),
+Pairs),
+length(Pairs, N),
+format('Found ~w route(s):\n', [N]),
+forall(member(D-P, Pairs),
+format(' ~w (~w km)~n', [P, D])).

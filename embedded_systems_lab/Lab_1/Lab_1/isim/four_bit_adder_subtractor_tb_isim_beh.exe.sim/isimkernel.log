@@ -1,0 +1,29 @@
+Command line:
+   four_bit_adder_subtractor_tb_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  45971
+
+Wed Feb 11 17:33:32 2026
+
+
+ Elaboration Time: 0.01 sec
+
+ Current Memory Usage: 196.407 Meg
+
+ Total Signals          : 123
+ Total Nets             : 33
+ Total Signal Drivers   : 33
+ Total Blocks           : 23
+ Total Primitive Blocks : 17
+ Total Processes        : 25
+ Total Traceable Variables  : 8
+ Total Scalar Nets and Variables : 393
+Total Line Count : 39
+
+ Total Simulation Time: 0.02 sec
+
+ Current Memory Usage: 274.006 Meg
+
+Wed Feb 11 17:33:54 2026
+
